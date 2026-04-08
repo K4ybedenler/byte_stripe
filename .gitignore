@@ -1,0 +1,8 @@
+# build artefacts
+build
+*.so
+
+# source files
+file*
+*.bin
+*m.*
